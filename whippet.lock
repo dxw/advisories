@@ -34,7 +34,7 @@
         {
             "name": "query-monitor",
             "src": "git@github.com:dxw-wordpress-plugins/query-monitor",
-            "revision": "325f53dfafbad3c90868e03f281284b847e72aa4"
+            "revision": "2ac1be01de624d105a660c6a241cfca5d11fb87e"
         },
         {
             "name": "redis-cache",
