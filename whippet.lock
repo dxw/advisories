@@ -19,7 +19,7 @@
         {
             "name": "co-authors-plus",
             "src": "git@github.com:dxw-wordpress-plugins/co-authors-plus",
-            "revision": "6d45d137bdda0b8626878ebe344b5412d4379161"
+            "revision": "39da85bfc710e1db314ad0c9a792d64381a64734"
         },
         {
             "name": "markdown-for-agents-and-statistics",
