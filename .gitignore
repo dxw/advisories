@@ -88,4 +88,5 @@ wp-content/languages/
 /wp-content/plugins/query-monitor
 /wp-content/plugins/redis-cache
 /wp-content/plugins/smtp
+/wp-content/plugins/stream
 /wp-content/plugins/two-factor
