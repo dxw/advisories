@@ -1,5 +1,5 @@
 {
-    "hash": "bc706bdd639d29c7fade377e496201c6864e4391",
+    "hash": "a80f8ecb7e152a5ace4c293fa2be3eec0509d6bb",
     "plugins": [
         {
             "name": "advanced-custom-fields-pro",
@@ -45,6 +45,11 @@
             "name": "smtp",
             "src": "git@github.com:dxw-wordpress-plugins/smtp",
             "revision": "e38d9b69470f0c75d6ebd3fc5eafd5a29998b83f"
+        },
+        {
+            "name": "stream",
+            "src": "git@github.com:dxw-wordpress-plugins/stream",
+            "revision": "ee82feefaaee325d7644c39ea7f6aa7e9992c450"
         },
         {
             "name": "two-factor",

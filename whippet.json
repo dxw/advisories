@@ -12,6 +12,7 @@
 		{"name": "query-monitor", "ref": "v4"},
 		{"name": "redis-cache", "ref": "v3"},
 		{"name": "smtp", "ref": "v1"},
+		{"name": "stream", "ref": "v4"},
 		{"name": "two-factor", "ref": "v0"}
 	]
 }
