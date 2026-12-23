@@ -49,7 +49,7 @@
         {
             "name": "stream",
             "src": "git@github.com:dxw-wordpress-plugins/stream",
-            "revision": "ee82feefaaee325d7644c39ea7f6aa7e9992c450"
+            "revision": "5c91e0932b1e2e7db72e054851dac0327d8a211d"
         },
         {
             "name": "two-factor",
